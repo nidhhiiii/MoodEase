@@ -1,0 +1,115 @@
+/* Google Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
+
+/* General Navbar Styling */
+body {
+    font-family: 'Outfit', sans-serif;
+}
+
+.shadow-sm {
+    background-color: #ffcc33;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-container {
+    padding: 1rem 1.5rem;
+}
+
+/* Navbar Brand & Logo */
+.navbar-brand img {
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+/* Desktop Navigation Links */
+.desktop-nav a {
+    font-weight: 500;
+    color: #374151;
+    transition: color 0.3s ease;
+    padding: 0.5rem;
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+}
+
+.desktop-nav a:hover {
+    color: #0a1f0a;
+}
+
+.desktop-nav .dropdown-item {
+    font-weight: 400;
+    font-size: 0.95rem;
+    padding: 0.75rem 1rem;
+    color: #374151;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.desktop-nav .dropdown-item:hover {
+    background-color: #f1ac0b;
+    color: #ffffff;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    border-radius: 0.5rem;
+    padding: 0.5rem 0;
+    min-width: 12rem;
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* Mobile Menu Button */
+.mobile-menu-btn {
+    color: #374151;
+    transition: transform 0.3s ease;
+}
+
+.mobile-menu-btn:hover {
+    transform: scale(1.1);
+}
+
+/* Mobile Sidebar */
+.mobile-sidebar {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    transition: transform 0.3s ease-in-out;
+}
+
+.mobile-link {
+    font-weight: 600;
+    font-size: 1.5rem;
+    color: #374151;
+    padding: 0.75rem 0;
+    transition: color 0.2s ease;
+}
+
+.mobile-link:hover {
+    color: #f1ac0b;
+}
+
+.mobile-dropdown-item {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #4b5563;
+    padding: 0.5rem 0;
+    transition: color 0.2s ease;
+}
+
+.mobile-dropdown-item:hover {
+    color: #f1ac0b;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

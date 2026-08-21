@@ -1,0 +1,131 @@
+/* QuickGames.css */
+
+/* General Page Styling */
+.quickgames-container {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #4f46e5, darkred);
+  min-height: 100vh;
+  padding: 40px;
+  color: white;
+  overflow-x: hidden;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Floating Header */
+.quickgames-container h1 {
+  font-size: 2.8rem;
+  text-align: center;
+  color: #ffcc33;
+  margin-bottom: 20px;
+  position: relative;
+  animation: floatText 3s ease-in-out infinite;
+}
+
+/* Game Grid */
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+  padding: 10px;
+}
+
+/* Game Card */
+.game-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid #ffcc33;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover Animations */
+.game-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.4);
+  background: rgba(255, 204, 51, 0.15);
+}
+
+/* Card Title */
+.game-card h3 {
+  color: #ffcc33;
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  transition: color 0.3s ease;
+}
+
+.game-card:hover h3 {
+  color: #ffffff;
+}
+
+/* Game Description */
+.game-card p {
+  color: #f5f5f5;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Button */
+.play-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #4f46e5;
+  background: #ffcc33;
+  border: none;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.play-btn:hover {
+  background: darkred;
+  color: #ffffff;
+  transform: scale(1.1);
+  box-shadow: 0px 6px 18px rgba(255, 204, 51, 0.5);
+}
+
+/* Floating Card Effect */
+@keyframes floatCard {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+.game-card {
+  animation: floatCard 6s ease-in-out infinite;
+}
+
+/* Floating Title Effect */
+@keyframes floatText {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+/* Fade In */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Scroll Effect */
+.games-grid::-webkit-scrollbar {
+  height: 8px;
+  background: #4f46e5;
+}
+
+.games-grid::-webkit-scrollbar-thumb {
+  background: #ffcc33;
+  border-radius: 10px;
+}
+
+.games-grid::-webkit-scrollbar-thumb:hover {
+  background: darkred;
+}

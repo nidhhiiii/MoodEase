@@ -1,0 +1,193 @@
+/* Container */
+.teen-stories {
+  font-family: outfit;
+  color: #fff;
+  background: #111;
+  overflow-x: hidden;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+.hero video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  animation: fadeUp 1s ease-in-out;
+}
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+.hero-text p {
+  margin-top: 1rem;
+  font-size: 1.25rem;
+  opacity: 0.9;
+}
+
+/* Stories Section */
+.stories-section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+.stories-section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+.story-card {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+  animation: fadeUp 1.2s ease;
+}
+.story-card video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.controls {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  display: flex;
+  gap: 10px;
+}
+.controls button {
+  background: rgba(0,0,0,0.6);
+  border: none;
+  color: #fff;
+  padding: 10px;
+  border-radius: 50%;
+  transition: background 0.3s, transform 0.2s;
+}
+.controls button:hover {
+  background: rgba(255,255,255,0.3);
+  transform: scale(1.1);
+}
+
+/* Navigation */
+.navigation {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+.navigation button {
+  padding: 10px 20px;
+  border: none;
+  background: #444;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+.navigation button:hover {
+  background: #666;
+  transform: translateY(-2px);
+}
+
+/* Story Details */
+.story-details {
+  margin-top: 1.5rem;
+}
+.story-text {
+  font-style: italic;
+  font-size: 1.0rem;
+}
+.story-author {
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+.platform {
+  margin-top: 0.5rem;
+  color: #bbb;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Grid Section */
+.stories-grid {
+  padding: 4rem 2rem;
+  background: #1a1a1a;
+  text-align: center;
+}
+.stories-grid h2 {
+  font-size: 2rem;
+}
+.grid {
+    margin-top:50px;
+  margin-left:70px;
+  gap:50px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width:800px;
+  height:770px;
+}
+.grid-item {
+  position:relative;
+  border-radius: 16px;
+  overflow: hidden;
+  animation: fadeUp 0.8s ease;
+  transition: transform 0.3s;
+}
+.grid-item video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.grid-item:hover {
+  transform: scale(1.05);
+}
+.grid-overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 1rem;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  text-align: left;
+  color: #fff;
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.icon {
+  font-size: 28px;
+  color: #555;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.icon:hover {
+  color: #ff5757; /* your theme color */
+  transform: scale(1.2) rotate(5deg);
+}
